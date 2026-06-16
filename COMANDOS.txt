@@ -1,0 +1,21 @@
+Criar uma database toda vez que for usar em um computador novo no Xampp
+
+
+CREATE DATABASE sistema_de_doacoes;
+
+para testar no seu computador com o mysql
+
+Baixar o python no seu computador e colocar isto no cmd para o site poder rodar:
+Baixando o flask e pymysql.
+
+py -m pip install flask pymysql
+
+
+Com o cmd aberto pegue a localização do arquivo.
+
+Ex: C:\Users\Marasco\Desktop\sistema_doacoes
+Coloque "cd" aperta espaço e coloque "C:\Users\Marasco\Desktop\sistema_doacoes"
+
+ai você só coloca o comando "python app.py"
+
+que vai gerar um localhost
